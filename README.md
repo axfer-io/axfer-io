@@ -1,16 +1,49 @@
-## Hi there 👋
+# axfer-io
 
-<!--
-**axfer-io/axfer-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems · Control · Debugging ⚙️  
+I/O 🔌, firmware 🔧, and systems that actually run 🚀
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I work close to the hardware.
+
+My focus is on **low-level embedded systems**, where software must be:
+- deterministic
+- debuggable on target
+- tightly coupled to real I/O
+
+I care less about abstractions and more about **systems that behave predictably under real conditions**.
+
+---
+
+## What you’ll find here
+
+- Embedded firmware projects
+- Control-oriented code (state machines, loops, timing)
+- Hardware I/O and drivers
+- Debugging tooling (OpenOCD, GDB, DAP)
+- Clean CMake-based build systems
+
+---
+
+## Tooling
+
+- Languages: C / C++
+- Build: CMake + presets
+- Debug: OpenOCD, GDB, SWD/JTAG
+- Platforms: RP2040 / RP2350 and similar MCUs
+- Editor: Neovim (NvChad)
+
+---
+
+## Philosophy
+
+If it can’t be debugged on real hardware, it’s not finished.
+
+---
+
+## Links
+
+- GitHub: https://github.com/axfer-io
